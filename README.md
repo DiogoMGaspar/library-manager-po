@@ -1,6 +1,6 @@
 # Library Manager
 
-A library manager split into the *core*, which contains all the core logic of the library, and the *app*, which contains all the user interaction classes. The required dependency provided for the class, *po-uilib*, is not included.
+A library manager split into the *core*, which contains all the core logic of the library, and the *app*, which contains all the user interaction classes. The required dependency provided for the class, *po-uilib*, is **not** included. The code will not run without it.
 
 The only available implementation is in portuguese.
 
