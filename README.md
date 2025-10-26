@@ -4,7 +4,7 @@ A library manager split into the *core*, which contains all the core logic of th
 
 The only available implementation is in portuguese.
 
-This was a project made for the PO (Programação com Objetos / Object Oriented Programming) class at IST.
+This was a project made for the PO (Programação com Objetos / Object Oriented Programming) class at IST alongside Leonardo Guerreiro.
 
 ## How to use
 
